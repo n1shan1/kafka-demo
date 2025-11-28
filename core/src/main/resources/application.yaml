@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: core
+  kafka:
+    consumer:
+      bootstrap-servers: ${KAFKA_BOOTSTRAP:localhost:9092}
+      group-id: pms-core-group
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.ByteArrayDeserializer
+      auto-offset-reset: earliest
+      enable-auto-commit: false
+    listener:
+      concurrency: 3  # equal to number of partitions assigned to this pod (see note)
+

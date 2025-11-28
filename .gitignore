@@ -1,0 +1,4 @@
+# Ignore Kafka broker data directory (logs, segments, etc.)
+/kafka-data/
+# If you want to keep an empty directory in repo, add a placeholder file like .gitkeep
+!/kafka-data/.gitkeep
